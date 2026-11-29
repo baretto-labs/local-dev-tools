@@ -36,4 +36,4 @@ If a future version of the plugin changes how data is handled, this page will be
 
 ## Contact
 
-Questions about this policy: [open an issue](https://github.com/baretto-labs/local-dev-tools/issues/new).
+Questions about this policy or your data: email [contact@baretto.fr](mailto:contact@baretto.fr), or [open an issue](https://github.com/baretto-labs/local-dev-tools/issues/new).

@@ -1,0 +1,56 @@
+name: Bug report
+description: Something does not work as expected in LocalDevTools.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug.
+        **Never paste real secrets** (production tokens, private keys, passwords). Use dummy values that reproduce the problem.
+  - type: input
+    id: ide
+    attributes:
+      label: IDE and version
+      description: "Help > About, e.g. IntelliJ IDEA 2026.3, WebStorm 2026.2"
+    validations:
+      required: true
+  - type: input
+    id: plugin-version
+    attributes:
+      label: Plugin version
+      description: "Settings > Plugins > LocalDevTools, e.g. 2026.3"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: "macOS 15, Windows 11, Ubuntu 24.04..."
+  - type: input
+    id: codec
+    attributes:
+      label: Tool / codec concerned
+      placeholder: "JWT, Base64, AES-256-GCM, PKCS12 inspector..."
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the LocalDevTools tool window
+        2. Select ...
+        3. Paste ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Error message, screenshot or stack trace (Help > Show Log) if any.
+    validations:
+      required: true

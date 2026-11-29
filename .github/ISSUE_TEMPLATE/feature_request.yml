@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest a new codec, format, option or improvement.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe your use case. What do you do today without this feature?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would you like LocalDevTools to do?
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Example input / output
+      description: Dummy values only, never real secrets.

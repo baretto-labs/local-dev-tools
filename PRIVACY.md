@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**LocalDevTools: JWT, Base64, AES & Hash Toolkit**, a plugin for JetBrains IDEs, published by Baretto Labs.
+**LocalDevTools: JWT, Base64, AES & Hash Toolkit**, a plugin for JetBrains IDEs, published by Baretto-Labs.
 
 Last updated: November 29, 2026
 

@@ -14,6 +14,10 @@ LocalDevTools is a commercial plugin: its source code is not published here. Thi
 
 Missing a codec, a format or an option? [Open a feature request](https://github.com/baretto-labs/local-dev-tools/issues/new?template=feature_request.yml).
 
+## Privacy
+
+LocalDevTools makes no network requests and collects no data. Read the [privacy policy](PRIVACY.md).
+
 ## Like the plugin?
 
 A rating on the [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/29341-localdevtools-jwt-base64-aes--hash-toolkit/reviews) helps other developers find it.
